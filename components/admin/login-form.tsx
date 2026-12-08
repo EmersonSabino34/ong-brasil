@@ -1,7 +1,6 @@
 "use client";
 
 import { useSearchParams } from "next/navigation";
-
 import { useActionState } from "react";
 
 import { adminSignIn, type AdminLoginState } from "@/app/admin/actions";
