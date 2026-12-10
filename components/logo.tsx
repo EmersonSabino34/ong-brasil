@@ -7,6 +7,7 @@ type LogoProps = {
 /** Símbolo: laço do infinito dourado + "check" (azul no fundo claro, branco no fundo escuro). */
 export function LogoMark({
   variant = "dark",
+  
   className = "",
   gradientId,
 }: {
