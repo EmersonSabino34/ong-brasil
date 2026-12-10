@@ -1,4 +1,5 @@
 type LogoProps = {
+  
   variant?: "dark" | "light";
   className?: string;
   /** Mostra só o símbolo, sem o nome */
