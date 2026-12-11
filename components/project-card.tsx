@@ -2,6 +2,7 @@ import Image, { type StaticImageData } from "next/image";
 
 import Link from "next/link";
 import type { ReactNode } from "react";
+
 import { ArrowRight, Icon, type IconName } from "@/components/icons";
 import { GoldIcon } from "@/components/ui";
 
