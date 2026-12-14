@@ -10,6 +10,7 @@ import {
   donation as d,
   
   formatMoney,
+  
   methodsByCurrency,
   minAmount,
   presets,
