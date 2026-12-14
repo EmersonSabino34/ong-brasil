@@ -8,7 +8,6 @@ import { ArrowLeft, ArrowRight, Check, CheckCircle, Copy, CreditCard, Heart, Lan
 import {
   
   donation as d,
-  
   formatMoney,
   
   methodsByCurrency,
